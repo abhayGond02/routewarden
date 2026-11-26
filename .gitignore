@@ -1,0 +1,25 @@
+# Build output
+**/target/
+node_modules/
+# The admin console is built from admin-ui/ into this folder (npm run build)
+api-management-service/src/main/resources/static/
+
+# Local secrets (database password etc.)
+**/.env
+
+# Runtime logs written by scripts/start-all.ps1
+logs/
+hs_err_pid*.log
+replay_pid*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.codeatlas/
+
+# Old local copy kept only as a backup
+_backup-my-old-code/
+
+# Course lecture notes (not my work) - kept locally only
+notes/
